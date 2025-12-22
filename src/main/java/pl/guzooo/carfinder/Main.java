@@ -1,4 +1,4 @@
-package pl.guzooo;
+package pl.guzooo.carfinder;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
 

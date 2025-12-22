@@ -1,2 +1,2 @@
-rootProject.name = "astrafinder"
+rootProject.name = "carfinder"
 
